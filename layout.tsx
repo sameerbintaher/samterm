@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Sameer — Portfolio",
+  title: "Sameer",
   description:
     "Full-Stack Engineer & UI Craftsperson. Open to new opportunities.",
   openGraph: {
-    title: "Sameer — Portfolio",
+    title: "Sameer",
     description: "Full-Stack Engineer & UI Craftsperson",
     type: "website",
   },
